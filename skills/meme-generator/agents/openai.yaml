@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meme Generator"
+  short_description: "Generate meme images through the async meme-generator API."
+  default_prompt: "Generate a meme image for this prompt and return the task result."

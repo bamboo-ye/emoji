@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: meme-api
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - api:18081
+
+  - job_name: meme-worker
+    metrics_path: /metrics
+    static_configs:
+      - targets:
+          - worker:18082

@@ -1,0 +1,16 @@
+.git
+.DS_Store
+outputs
+work
+data
+tmp
+*.log
+.cache
+.cache/
+.docker-build/
+.git/
+.env
+data/
+tmp/
+outputs/
+work/

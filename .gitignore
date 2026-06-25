@@ -1,0 +1,10 @@
+.DS_Store
+.env
+data/
+tmp/
+*.log
+bin/
+.docker-build/
+.cache/
+outputs/
+work/
